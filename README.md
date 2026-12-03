@@ -2,12 +2,12 @@
 
 An original 2D top-down racing game for the browser: three coastal circuits, eight named rival machines, checkpoint-gated laps, drift and event moments, and a results screen that replays how each race was decided.
 
-![make.fun competition](https://make.fun/badge/best-racing-game-20261202-2000.svg)
-![rank](https://make.fun/badge/best-racing-game-20261202-2000/ishiemon/aurora-coast-grand-prix/rank.svg)
-![reward](https://make.fun/badge/best-racing-game-20261202-2000/ishiemon/aurora-coast-grand-prix/reward.svg)
+[![make.fun competition](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/ishiemon/aurora-coast-grand-prix/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/ishiemon/aurora-coast-grand-prix/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 Entry for the make.fun competition **Make the best racing game** (best-racing-game-20261202-2000):
-https://make.fun/c/best-racing-game-20261202-2000
+https://make.fun/bounty/best-racing-game-20261202-2000
 
 ## Play
 
